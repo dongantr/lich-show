@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Đồ Nghề Đi Show</title>
+<meta name="claude:search" content="Trang giới thiệu đồ nghề và phần mềm cho người làm kỹ thuật sự kiện của Trần Đông An. Khách xem bộ đồ nghề 9 và 12 món, phần mềm phát nhạc, karaoke, điều khiển mixer, chống hú, tích checklist đi show miễn phí rồi soạn tin nhắn hỏi hàng. Nền đỏ và hồng, tranh vẽ một buổi show.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Bộ đồ nghề cho kỹ thuật viên âm thanh và phần mềm chạy show của Trần Đông An.">
+<meta name="theme-color" content="#CE2418">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23CE2418'/%3E%3Cpath d='M7 8h18v6H19v11h-6V14H7z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="font/font.css">
+<link rel="stylesheet" href="trang.css">
+</head>
+<body>
+<a class="skip" href="#do-nghe">Tới phần đồ nghề</a>
+
+<header>
+  <nav aria-label="Các phần của trang">
+    <a href="#do-nghe">Đồ nghề</a><a href="#phan-mem">Phần mềm</a><a href="#mien-phi">Miễn phí</a><a href="#ve-toi">Về tôi</a>
+  </nav>
+  <a class="hoi" href="#hoi-hang">Hỏi hàng <b id="dem" hidden></b></a>
+</header>
+
+<main>
+<section class="dau" id="dau">
+  <h1>Đồ Nghề Đi Show</h1>
+  <p>Bộ dụng cụ cho kỹ thuật viên mới vào nghề, và phần mềm chạy show do tôi viết. Tôi là Trần Đông An, kỹ thuật âm thanh.</p>
+  <div class="cuon" tabindex="0" role="group" aria-label="Tranh một buổi show. Bấm vào thẻ để tới món đó">
+    <div class="tranh">
+      <svg viewBox="0 0 1440 470" aria-hidden="true">
+        <!-- sân khấu: phông, dàn đèn, luồng sáng -->
+        <path d="M470 60H990V390H470Z" fill="#8F120B"/>
+        <g fill="#FFC6CF" opacity=".28"><path d="M540 82 450 380H620Z"/><path d="M920 82 840 380H1010Z"/><path d="M730 82 640 380H820Z"/></g>
+        <path d="M456 44H1004V66H456ZM456 44V392M1004 44V392" fill="none" stroke="#2A0610" stroke-width="7"/>
+        <path d="M456 66 482 44 508 66 534 44 560 66 586 44 612 66 638 44 664 66 690 44 716 66 742 44 768 66 794 44 820 66 846 44 872 66 898 44 924 66 950 44 976 66 1004 44" fill="none" stroke="#2A0610" stroke-width="4"/>
+        <g fill="#2A0610"><path d="M526 66H554L548 92H532Z"/><path d="M716 66H744L738 92H722Z"/><path d="M906 66H934L928 92H912Z"/></g>
+        <!-- màn LED -->
+        <rect x="606" y="118" width="248" height="140" fill="#2A0610"/><rect x="614" y="126" width="232" height="124" fill="#FFC6CF"/>
+        <path id="song" stroke="#CE2418" stroke-width="6" stroke-linecap="round" fill="none"/>
+        <!-- loa -->
+        <g fill="#2A0610"><rect x="486" y="176" width="46" height="150" rx="3"/><rect x="474" y="326" width="70" height="66" rx="3"/><rect x="928" y="176" width="46" height="150" rx="3"/><rect x="916" y="326" width="70" height="66" rx="3"/></g>
+        <g fill="#FFC6CF"><circle cx="509" cy="204" r="14"/><circle cx="509" cy="244" r="14"/><circle cx="509" cy="284" r="14"/><circle cx="951" cy="204" r="14"/><circle cx="951" cy="244" r="14"/><circle cx="951" cy="284" r="14"/></g>
+        <g fill="#CE2418"><circle cx="509" cy="359" r="23"/><circle cx="951" cy="359" r="23"/></g>
+        <!-- ca sĩ -->
+        <path d="M716 392 722 330 712 280Q730 266 750 280L744 330 756 392H738L733 344 730 392Z" fill="#fff"/><circle cx="731" cy="252" r="15" fill="#2A0610"/><path d="M746 284 766 268 750 256" fill="none" stroke="#fff" stroke-width="8" stroke-linejoin="round"/><path d="M752 258 742 250" stroke="#2A0610" stroke-width="8" stroke-linecap="round"/>
+        <!-- kỹ thuật viên quỳ dán dây -->
+        <path d="M588 392V372H612L604 344 622 316Q640 306 652 322L646 356 640 392Z" fill="#fff"/><path d="M646 326 668 356 664 384" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><circle cx="650" cy="296" r="14" fill="#2A0610"/><path d="M636 290H664" stroke="#FFC6CF" stroke-width="6"/><circle cx="665" cy="291" r="5" fill="#fff"/><path d="M606 346H630V368H606Z" fill="#CE2418" stroke="#2A0610" stroke-width="3"/><path d="M652 388H706" stroke="#FFC6CF" stroke-width="6"/>
+        <!-- loa kiểm âm -->
+        <path d="M806 392 822 354H862L870 392Z" fill="#2A0610"/><circle cx="842" cy="374" r="11" fill="#CE2418"/>
+        <!-- xe tải -->
+        <rect x="70" y="196" width="246" height="186" fill="#fff"/><rect x="86" y="212" width="214" height="154" fill="#2A0610"/>
+        <path d="M316 254H372Q386 254 392 268L408 318V382H316Z" fill="#FFC6CF"/><path d="M330 268H370L386 314H330Z" fill="#2A0610"/>
+        <g fill="#CE2418" stroke="#FFC6CF" stroke-width="4"><rect x="100" y="304" width="76" height="58"/><rect x="184" y="320" width="100" height="42"/><rect x="100" y="256" width="60" height="44"/><rect x="190" y="274" width="58" height="42"/></g>
+        <path d="M130 333H146M224 341H244M122 278H138M210 295H228" stroke="#fff" stroke-width="6"/>
+        <!-- khán giả -->
+        <g fill="#8F120B"><path d="M1018 412V384Q1034 362 1050 384V412ZM1058 412V376Q1076 354 1092 376V412ZM1100 412V386Q1116 364 1132 386V412Z"/><circle cx="1034" cy="358" r="12"/><circle cx="1075" cy="350" r="12"/><circle cx="1116" cy="361" r="12"/></g>
+        <!-- bàn FOH -->
+        <path d="M1292 392 1296 300 1284 262Q1304 238 1330 260L1326 392Z" fill="#fff"/><circle cx="1306" cy="226" r="17" fill="#2A0610"/><path d="M1290 224Q1290 202 1308 204 1326 204 1324 226" fill="none" stroke="#FFC6CF" stroke-width="5"/><rect x="1284" y="220" width="10" height="17" rx="4" fill="#FFC6CF"/>
+        <path d="M1290 268 1262 292 1246 276" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><rect x="1232" y="250" width="17" height="30" rx="3" fill="#2A0610"/>
+        <path d="M1156 330H1396V392H1156Z" fill="#2A0610"/><path d="M1200 330 1212 306H1290L1296 330Z" fill="#FFC6CF"/><g stroke="#CE2418" stroke-width="4"><path d="M1222 312V326M1234 312V326M1246 312V326M1258 312V326M1270 312V326M1280 312V326"/></g>
+        <path d="M1330 330 1342 290H1394L1384 330Z" fill="#FFC6CF"/><path d="M1348 312 1356 302 1362 318 1370 300 1378 312" fill="none" stroke="#CE2418" stroke-width="4"/>
+        <!-- nền -->
+        <rect y="392" width="1440" height="78" fill="#2A0610"/><g fill="#2A0610"><circle cx="138" cy="388" r="27"/><circle cx="352" cy="388" r="27"/></g><g fill="#fff"><circle cx="138" cy="388" r="11"/><circle cx="352" cy="388" r="11"/></g>
+        <path d="M1160 410H1000Q960 410 930 410H560" fill="none" stroke="#CE2418" stroke-width="5"/>
+      </svg>
+      <a style="left:13.2%;top:29%" href="#pm-show">Quản lý show và kho</a>
+      <a style="left:42.6%;top:92%" class="duoi" href="#do-nghe">Bộ đồ nghề</a>
+      <a style="left:50.7%;top:23%" href="#pm-karaoke">Karaoke</a>
+      <a style="left:58.4%;top:92%" class="duoi" href="#pm-hu">Chống hú</a>
+      <a style="left:84%;top:92%" class="duoi" href="#pm-mixer">Điều khiển mixer</a>
+      <a class="cao" style="left:94%;top:36%" href="#pm-nhac">Phát nhạc</a>
+    </div>
+  </div>
+</section>
+
+<section class="do" id="do-nghe">
+  <h2>Đồ nghề</h2>
+  <p class="mo">Chín món để quấn cáp, thử điện, siết ốc và đánh dấu trong show đầu tiên. Món nào có giới hạn, tôi ghi ngay dưới món đó.</p>
+  <div id="mon"></div>
+  <div id="bo"></div>
+  <div class="tim"><div><h3>Đang tìm nguồn</h3><p>Chọn món bạn cần, tôi nhắn lại khi có hàng và có giá.</p></div><div id="tim"></div></div>
+</section>
+
+<section class="nhac" id="pm-nhac">
+  <div class="chu">
+    <h2 id="phan-mem">Phần mềm</h2>
+    <h3>Phát nhạc cho show</h3>
+    <p class="toi">Đã chạy ở tiệc cưới thật.</p>
+    <p>Cài trên laptop Windows. Quét mã QR là điện thoại thành cái remote: chọn bài, kéo Master, Fade out. Dùng chung Wi-Fi, không phải cài app.</p>
+    <ul><li>Phím tắt và MIDI cho từng bài</li><li>Đồng hồ đếm ngược, sóng nhạc, điểm vào và ra</li><li>Nhạc nền tự chạy khi hết bài</li><li>Điện thoại rớt mạng, nhạc vẫn chạy trên laptop</li></ul>
+    <button type="button" data-ma="nhac">Hỏi mua</button>
+  </div>
+  <video controls playsinline preload="none" poster="anh/clip-bia.webp" width="608" height="1080" aria-label="Clip 25 giây: điều khiển nhạc bằng điện thoại"><source src="anh/clip.mp4" type="video/mp4"></video>
+  <img src="anh/nhac-may-tinh.webp" width="1300" height="664" loading="lazy" alt="Màn hình phát nhạc trên laptop: đồng hồ đếm, sóng nhạc và danh sách bài">
+</section>
+
+<section class="pm">
+  <article id="pm-mixer">
+    <div class="chu"><h3>Điều khiển mixer từ xa</h3><p class="toi">Bản thử. Mới chạy với máy giả lập, chưa thử với máy thật.</p><p>Một màn hình cho Xilica, Midas M32, Yamaha DM3 và theo dõi micro Shure. Cài trên Windows, mở thêm trên điện thoại hoặc iPad.</p><button type="button" data-ma="mixer">Đăng ký dùng thử</button></div>
+    <div class="hai"><img src="anh/mixer-may-tinh.webp" width="1250" height="796" loading="lazy" alt="Dãy fader của mixer trên máy tính"><img src="anh/mixer-dien-thoai.webp" width="560" height="1053" loading="lazy" alt="Dãy fader của mixer trên điện thoại"></div>
+  </article>
+  <article id="pm-karaoke">
+    <div class="chu"><h3>Karaoke</h3><p class="toi">Bản thử. Auto tune đã có nhưng chưa thử với soundcard thật.</p><p>Khách quét mã QR rồi tự chọn bài trên điện thoại. Có hàng chờ, chỉnh tông, bài trong máy và bài YouTube. Chạy trên Windows.</p><button type="button" data-ma="karaoke">Đăng ký dùng thử</button></div>
+    <div class="hai"><img src="anh/karaoke-may-tinh.webp" width="1360" height="860" loading="lazy" alt="Màn hình karaoke trên máy tính với danh sách bài và hàng chờ"><img src="anh/karaoke-dien-thoai.webp" width="560" height="846" loading="lazy" alt="Chỉnh tông và âm lượng trên điện thoại"></div>
+  </article>
+  <article id="pm-hu">
+    <div class="chu"><h3>Chống hú AI</h3><p class="toi">Đang phát triển, chạy với mixer giả lập. Đừng dùng trong show lúc này.</p><p>Nghe tín hiệu, phân biệt tiếng hú với giọng nói và nhạc cụ, rồi đề xuất cắt đúng tần số đó. Bạn duyệt thì máy mới cắt, hoặc để máy tự cắt. Làm cho Midas M32 trước, Yamaha DM3 còn hạn chế.</p><button type="button" data-ma="hu">Báo tôi khi có bản mới</button></div>
+    <img src="anh/chong-hu.webp" width="1300" height="830" loading="lazy" alt="Màn hình chống hú: phổ tần, tần số đang hú và nút cắt 3 dB">
+  </article>
+  <article id="pm-show" class="gon">
+    <h3>Quản lý show và kho</h3>
+    <div class="chu"><p class="toi">Tư vấn theo từng công ty.</p><p>Trang web cho công ty cho thuê âm thanh, ánh sáng, LED: nhận show, xếp lịch nhân sự, chấm công, soạn đồ và ghi đồ ra vào kho.</p><button type="button" data-ma="show">Hỏi về phần mềm này</button></div>
+  </article>
+</section>
+
+<section class="free" id="mien-phi">
+  <h2>Miễn phí</h2>
+  <div class="free-dau"><div><h3>Checklist đi show</h3><p>Tích ngay trên điện thoại, máy tự nhớ. Dùng xong bấm xóa để làm show khác.</p></div>
+  <p class="nut"><button type="button" id="chep-cl">Chép checklist</button><button type="button" id="xoa-cl" class="nhe">Xóa dấu tích</button></p></div>
+  <div id="cl"></div>
+  <p id="cl-bao" role="status"></p>
+  <div class="rider"><h3>Mẫu rider kỹ thuật cho band</h3><div class="chu"><p>Bản điền sẵn cấu hình mẫu: patch list 32 kênh cho Midas M32, mix bus, matrix, bảng Xilica XP-4080, backline và lịch soundcheck. Bạn sửa lại theo band.</p><button type="button" data-ma="rider">Xin mẫu rider</button></div></div>
+</section>
+
+<section class="toi-la" id="ve-toi">
+  <h2>Về tôi</h2>
+  <div><p>Tôi là Trần Đông An, kỹ thuật âm thanh kiêm giám sát show.</p><p>Phần mềm ở đây bắt đầu từ việc tôi cần khi chạy show: đứng xa laptop vẫn chỉnh được nhạc, nhìn một màn hình là thấy đủ mixer và micro.</p></div>
+</section>
+
+<section class="gui" id="hoi-hang">
+  <div>
+    <h2>Hỏi hàng</h2>
+    <p>Chọn món ở trên, trang soạn sẵn tin nhắn cho bạn. Tôi báo lại giá cuối, tiền ship và ngày giao. Trang này không thu tiền.</p>
+    <ul id="ds"></ul>
+  </div>
+  <form id="f">
+    <label for="ten">Tên</label><input id="ten" autocomplete="name">
+    <label for="sdt">Số điện thoại hoặc Zalo</label><input id="sdt" type="tel" autocomplete="tel">
+    <label for="ghi">Ghi chú</label><textarea id="ghi" rows="2"></textarea>
+    <label for="tin">Tin nhắn soạn sẵn</label><textarea id="tin" rows="7" readonly></textarea>
+    <p class="nut"><button id="chep">Chép tin nhắn</button><a id="zalo" hidden>Mở Zalo</a></p>
+    <p id="bao" role="status"></p>
+  </form>
+</section>
+</main>
+
+<footer><b>Đồ Nghề Đi Show</b><p id="lh"></p></footer>
+<script src="du-lieu.js"></script>
+<script src="trang.js"></script>
+</body>
+</html>
