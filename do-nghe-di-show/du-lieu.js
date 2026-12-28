@@ -1,4 +1,4 @@
-// SỬA Ở ĐÂY: liên hệ, giá, sản phẩm, checklist. Lưu lại là trang web đổi theo.
+// SỬA Ở ĐÂY: liên hệ, giá, sản phẩm. Lưu lại là trang web đổi theo.
 
 const LIEN_HE = {
   zalo: '0945041023',  // số Zalo, ví dụ '09xxxxxxxx'. Điền vào thì nút "Mở Zalo" tự hiện
@@ -52,19 +52,11 @@ const TIM_HANG = [
   { ma: 'macro', ten: 'Bàn phím macro', mota: 'Chuyển clip, tắt hình bằng một phím' },
 ];
 
-// Tên hiện trong tin nhắn khi khách bấm nút ở phần Phần mềm và Miễn phí
+// Tên hiện trong tin nhắn khi khách bấm nút ở phần Phần mềm
 const MUC_KHAC = {
   nhac: 'Phần mềm phát nhạc cho show',
   karaoke: 'Phần mềm karaoke, bản thử',
   mixer: 'Phần mềm điều khiển mixer từ xa, bản thử',
   hu: 'Phần mềm chống hú AI, báo khi có bản mới',
   show: 'Phần mềm quản lý show và kho',
-  rider: 'Xin mẫu rider kỹ thuật',
 };
-
-const CHECKLIST = [
-  { nhom: 'Âm thanh', viec: ['Mixer và stagebox', 'Loa chính, sub, monitor', 'Micro không dây, lá sóng', 'Micro dự phòng khác dải sóng', 'DI box cho laptop, nhạc cụ', 'Chân loa, chân micro'] },
-  { nhom: 'Điện và cáp', viec: ['Hỏi điểm đấu điện, loại nguồn', 'Tủ điện, cáp tổng, cáp nhánh', 'Tách điện âm thanh với đèn, LED', 'XLR, DMX, CAT6, HDMI dự phòng', 'Băng keo, dây rút, bọc dây lối đi'] },
-  { nhom: 'Hình và ánh sáng', viec: ['Kích thước màn LED, số cabin', 'Processor và máy phát dự phòng', 'Đèn sân khấu, đèn mặt người', 'Bàn điều khiển, DMX splitter', 'Chạy thử video đủ khung hình'] },
-  { nhom: 'Trước khi lên xe', viec: ['Pin mới cho mọi micro', 'Nhạc chép vào 2 máy và USB', 'Bạt che nếu diễn ngoài trời', 'Bộ đàm cho từng bộ phận', 'Ghi số lượng đồ mang đi', 'Đếm lại đồ khi về'] },
-];

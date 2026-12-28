@@ -73,17 +73,6 @@ $('f').addEventListener('submit', async e => {
   catch { $('tin').focus(); $('tin').select(); $('bao').textContent = 'Máy không cho chép tự động. Tin nhắn đã được bôi đen, bạn chép bằng tay.'; }
 });
 
-// ---- checklist, nhớ theo tên việc nên đổi thứ tự không bị lệch
-const tich = doc(LAU, 'checklist');
-$('cl').innerHTML = CHECKLIST.map(n => `<fieldset><legend>${n.nhom}</legend>${n.viec.map(v => `<label><input type="checkbox" value="${v}"${tich[v] ? ' checked' : ''}><span>${v}</span></label>`).join('')}</fieldset>`).join('');
-$('cl').addEventListener('change', e => { if (e.target.checked) tich[e.target.value] = 1; else delete tich[e.target.value]; luu(LAU, 'checklist', tich); $('cl-bao').textContent = ''; });
-$('xoa-cl').addEventListener('click', () => { for (const k in tich) delete tich[k]; luu(LAU, 'checklist', tich); $('cl').querySelectorAll('input').forEach(i => i.checked = false); $('cl-bao').textContent = 'Đã xóa hết dấu tích.'; });
-$('chep-cl').addEventListener('click', async () => {
-  const t = CHECKLIST.map(n => n.nhom + '\n' + n.viec.map(v => `[${tich[v] ? 'x' : ' '}] ${v}`).join('\n')).join('\n\n');
-  try { await navigator.clipboard.writeText(t); $('cl-bao').textContent = 'Đã chép checklist, dán vào Zalo hoặc ghi chú.'; }
-  catch { $('cl-bao').textContent = 'Máy không cho chép tự động. Bạn chụp màn hình phần này nhé.'; }
-});
-
 // ---- liên hệ
 const L = LIEN_HE, so = s => s.replace(/\D/g, ''), lk = (u, t) => `<a href="${u}">${t}</a>`;
 if (L.zalo) { $('zalo').hidden = false; $('zalo').href = 'https://zalo.me/' + so(L.zalo); }
