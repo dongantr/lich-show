@@ -7,7 +7,8 @@ const LIEN_HE = {
   tiktok: '',    // link kênh TikTok, bắt đầu bằng https://
 };
 
-// 9 món trong bộ cơ bản, chia theo chỗ dùng. "hinh" là tên hình vẽ trong trang.js
+// 9 món trong bộ cơ bản, chia theo chỗ dùng. "hinh" là tên ảnh trong thư mục anh/mon (tui = anh/mon/tui.webp).
+// Có ảnh hàng thật thì chép đè lên file đó (khổ 640 x 480) và xóa dòng của món đó trong NGUON_ANH
 const MON = [
   { nhom: 'Đeo lên người', mon: [
     { hinh: 'tui', ten: 'Túi đeo hông', loai: 'Total THT16P3011, 8 ngăn, kèm dây đai' },
@@ -24,6 +25,19 @@ const MON = [
     { hinh: 'day', ten: 'Dây dán quấn cáp', loai: 'Cuộn 5 m, cắt dài ngắn tùy ý' },
     { hinh: 'keo', ten: 'Băng keo vải đen', loai: '48 mm x 10 m. Đây không phải băng gaffer' },
   ] },
+];
+
+// Ảnh minh họa lấy từ Wikimedia Commons. Giấy phép bắt buộc ghi tên tác giả, đừng xóa khi còn dùng ảnh.
+const NGUON_ANH = [
+  { hinh: 'tui', tacGia: 'Baytownbert', giayPhep: 'CC BY-SA 3.0', linkPhep: 'https://creativecommons.org/licenses/by-sa/3.0/', trang: 'https://commons.wikimedia.org/wiki/File:Iron_Worker.jpg' },
+  { hinh: 'den', tacGia: 'Ntoshi', giayPhep: 'CC BY-SA 3.0', linkPhep: 'https://creativecommons.org/licenses/by-sa/3.0/', trang: 'https://commons.wikimedia.org/wiki/File:A_flashlight_to_install_to_a_head.JPG' },
+  { hinh: 'gang', tacGia: '北藝大通識課小組', giayPhep: 'CC BY 4.0', linkPhep: 'https://creativecommons.org/licenses/by/4.0/', trang: 'https://commons.wikimedia.org/wiki/File:3M%E8%88%92%E9%81%A9%E5%9E%8B%E6%AD%A2%E6%BB%91%E8%80%90%E7%A3%A8%E6%89%8B%E5%A5%97_%E5%8C%97%E8%97%9D%E5%A4%A7_20241219.jpg' },
+  { hinh: 'tai', tacGia: 'Sokolikmawwer0', giayPhep: 'CC BY-SA 3.0', linkPhep: 'https://creativecommons.org/licenses/by-sa/3.0/', trang: 'https://commons.wikimedia.org/wiki/File:A_pair_of_orange_foam_earplugs.jpg' },
+  { hinh: 'but', tacGia: 'August Geyler', giayPhep: 'CC BY-SA 4.0', linkPhep: 'https://creativecommons.org/licenses/by-sa/4.0/', trang: 'https://commons.wikimedia.org/wiki/File:Screwdriver_test_light.jpg' },
+  { hinh: 'tuavit', tacGia: 'Jiří Sedláček', giayPhep: 'CC BY-SA 4.0', linkPhep: 'https://creativecommons.org/licenses/by-sa/4.0/', trang: 'https://commons.wikimedia.org/wiki/File:Bit_screwdriver.jpg' },
+  { hinh: 'jack', tacGia: 'Mariofergo', giayPhep: 'CC BY-SA 4.0', linkPhep: 'https://creativecommons.org/licenses/by-sa/4.0/', trang: 'https://commons.wikimedia.org/wiki/File:Conector_XLR.jpg' },
+  { hinh: 'day', tacGia: 'StromBer', giayPhep: 'CC BY-SA 3.0', linkPhep: 'https://creativecommons.org/licenses/by-sa/3.0/', trang: 'https://commons.wikimedia.org/wiki/File:Klettkabelbinder.JPG' },
+  { hinh: 'keo', tacGia: 'Ralf Roletschek', giayPhep: 'CC BY-SA 3.0', linkPhep: 'https://creativecommons.org/licenses/by-sa/3.0/', trang: 'https://commons.wikimedia.org/wiki/File:13-01-02-inventur-wmde-blitz-11.jpg' },
 ];
 
 // gia: số tiền (đồng). Để 0 thì trang ghi "Hỏi giá".
