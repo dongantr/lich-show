@@ -96,6 +96,6 @@ $('chep-cl').addEventListener('click', async () => {
 const L = LIEN_HE, so = s => s.replace(/\D/g, ''), lk = (u, t) => `<a href="${u}">${t}</a>`;
 if (L.zalo) { $('zalo').hidden = false; $('zalo').href = 'https://zalo.me/' + so(L.zalo); }
 $('lh').innerHTML = [L.zalo && 'Zalo ' + lk('https://zalo.me/' + so(L.zalo), L.zalo), L.dienThoai && 'Gọi ' + lk('tel:' + so(L.dienThoai), L.dienThoai),
-  L.facebook && lk(L.facebook, 'Facebook'), L.tiktok && lk(L.tiktok, 'TikTok')].filter(Boolean).join(', ') || 'Bản xem thử, chưa điền số Zalo và link page.';
+  L.facebook && lk(L.facebook, 'Facebook'), L.tiktok && lk(L.tiktok, 'TikTok')].filter(Boolean).join(', ') || 'Số Zalo và link page sẽ cập nhật tại đây.';
 ve();
 }

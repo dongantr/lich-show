@@ -1,7 +1,7 @@
 // SỬA Ở ĐÂY: liên hệ, giá, sản phẩm, checklist. Lưu lại là trang web đổi theo.
 
 const LIEN_HE = {
-  zalo: '',      // số Zalo, ví dụ '09xxxxxxxx'. Điền vào thì nút "Mở Zalo" tự hiện
+  zalo: '0945041023',  // số Zalo, ví dụ '09xxxxxxxx'. Điền vào thì nút "Mở Zalo" tự hiện
   dienThoai: '', // số gọi
   facebook: '',  // link page Facebook, bắt đầu bằng https://
   tiktok: '',    // link kênh TikTok, bắt đầu bằng https://
